@@ -1,0 +1,1 @@
+# Predictive Policing Critique\n\nPredictive Policing Critique - Evidence-based systemic critique.\n\nKeywords: predictive, policing, critique\n\nView full investigation: https://ai-labor-truth.manus.space
